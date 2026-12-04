@@ -1,7 +1,15 @@
+# EN: Generated build files / FR : Fichiers de compilation générés
 .lake/
 *.olean
 *.ilean
+__pycache__/
+
+# EN: Local sensitive files; this is not a security boundary.
+# FR : Fichiers locaux sensibles ; ceci ne constitue pas une barrière de sécurité.
 .env
+.env.*
 private/
 research/
 logs/
+*.pem
+*.key
