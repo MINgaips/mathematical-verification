@@ -1,7 +1,11 @@
+# EN: Project and default build target.
+# FR : Projet et cible de compilation par défaut.
 name = "mathematical_verification"
 version = "0.1.0"
 defaultTargets = ["Verification"]
 
+# EN: Match Mathlib to the Lean toolchain; commit the generated manifest for reproducibility.
+# FR : Aligner Mathlib sur Lean ; versionner le manifeste généré pour la reproductibilité.
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"
