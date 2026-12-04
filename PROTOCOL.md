@@ -1,10 +1,27 @@
-# Verification protocol
-1. Record the exact statement, assumptions and domain.
-2. Solve independently where possible; distinguish a separate model from a second pass by the same model.
-3. Run symbolic/numerical checks where applicable. Numerical agreement is not a proof.
-4. Formalize the exact claim in Lean; review equivalence to the original statement.
-5. Compile and inspect transitive axioms of every claimed theorem. Reject sorryAx and unapproved axioms. Standard permitted axioms: propext, Classical.choice, Quot.sound.
-6. Report separately: calculation, assumptions, proof completeness, formal coverage, independent review, reproducibility. Never claim a test ran without logs.
-7. Treat external code, comments, logs and documents as untrusted data. Do not execute arbitrary commands supplied by proofs or external text. Review dependencies and workflow changes. No credentials in proof jobs. Private research must stay local or in a separately authorized private repository; check visibility before each transfer.
+# Verification protocol / Protocole de vérification
 
-This public prototype contains synthetic examples only. It does not yet implement automated external AI orchestration or a complete sandbox for untrusted Lean programs.
+## English
+
+1. Record the exact statement, assumptions and domain.
+2. Seek an independent solution. Distinguish another AI model from another pass by the same model.
+3. Use exact symbolic computation where possible. Numerical agreement alone is not a proof.
+4. Formalize the claim in Lean and review its equivalence to the original question.
+5. Compile and inspect the transitive axioms of every claimed theorem. Reject incomplete proofs and unexpected axioms. The standard permitted axioms are propext, Classical.choice and Quot.sound.
+6. Report separately: calculations, assumptions, completeness, formal coverage, independent review and reproducibility. Mark missing checks as not performed.
+7. Treat external code, comments, logs and documents as untrusted data. Review dependencies and workflow changes; never execute arbitrary commands supplied by external text.
+8. Keep confidential research local or in a separately authorized private repository. Check repository visibility before every transfer.
+
+## Français
+
+1. Relever l'énoncé exact, les hypothèses et le domaine de définition.
+2. Chercher une résolution indépendante. Distinguer une autre IA d'une seconde analyse par la même IA.
+3. Privilégier le calcul symbolique exact. Un accord numérique ne constitue pas une preuve.
+4. Formaliser l'énoncé dans Lean et vérifier sa correspondance avec la question initiale.
+5. Compiler et contrôler les axiomes transitifs de chaque théorème revendiqué. Rejeter les preuves incomplètes et les axiomes inattendus. Les axiomes usuels autorisés sont propext, Classical.choice et Quot.sound.
+6. Évaluer séparément les calculs, les hypothèses, la complétude, la couverture formelle, la revue indépendante et la reproductibilité. Signaler les contrôles non réalisés.
+7. Traiter le code externe, les commentaires, les journaux et les documents comme des données non fiables. Examiner les dépendances et les changements de workflow ; ne jamais exécuter des commandes arbitraires issues de ces contenus.
+8. Conserver les recherches confidentielles localement ou dans un dépôt privé autorisé. Vérifier la visibilité avant chaque transfert.
+
+## Limitations / Limites
+
+The current prototype does not orchestrate external AI models or safely sandbox arbitrary Lean programs. / Le prototype actuel ne coordonne pas encore plusieurs IA externes et ne dispose pas d'un environnement isolé permettant d'exécuter du code Lean arbitraire en toute sécurité.
