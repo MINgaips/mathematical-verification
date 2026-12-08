@@ -1,6 +1,33 @@
 # Mathematical Verification / Vérification mathématique
 
+[![Verify Lean](https://github.com/MINgaips/mathematical-verification/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/MINgaips/mathematical-verification/actions/workflows/verify.yml)
+
 [English](#english) | [Français](#français)
+
+## Quick demo / Démo rapide
+
+This [Lean 4 example](Verification.lean) checks that `3/4 + 1/4 = 1` using exact rational arithmetic with Mathlib.
+
+Cet [exemple Lean 4](Verification.lean) vérifie que `3/4 + 1/4 = 1` avec les rationnels exacts de Mathlib.
+
+```lean
+theorem rational_smoke : (3 : ℚ) / 4 + 1 / 4 = 1 := by
+  norm_num
+```
+
+After [setting up the project](#getting-started), run this command to check the examples and list the axioms they use.
+
+Après [avoir installé le projet](#pour-commencer), lancez cette commande pour vérifier les exemples et afficher les axiomes qu’ils utilisent.
+
+```sh
+lake env lean Verification.lean
+```
+
+The output includes this line for the rational example. / La sortie contient cette ligne pour l’exemple sur les rationnels.
+
+```text
+'rational_smoke' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
 
 ## English
 
